@@ -12,6 +12,26 @@ of them transfer across corpora and languages.
 | NV4 | Calibration-first + selective prediction (Platt/Isotonic, risk-coverage) | `src/calibration/` |
 | NV5 | Sufficiently powered statistics (multi-seed bootstrap CI, TOST equivalence) | `src/eval/stats.py` |
 
+## Citation
+
+If you use this code, please cite:
+
+> Hoang Duc Trung, Oni Damilola Igbagbo, Michael Omar, Hoang Thi Minh Chau, Le Hoang Son (2026).
+> *Language Transfers, Acoustics Do Not: A Leakage-Free, Confound-Controlled and Cross-Lingual Reappraisal of
+> Multimodal Depression Detection*. In Proceedings of the International Conference on Autonomous Machine Intelligence
+> (AMI 2027), April 22-24, 2027, Vinh Long, Vietnam, in press.
+
+```bibtex
+@inproceedings{hoang2026language,
+  title     = {Language Transfers, Acoustics Do Not: A Leakage-Free, Confound-Controlled and Cross-Lingual Reappraisal of Multimodal Depression Detection},
+  author    = {Hoang, Duc Trung and Igbagbo, Oni Damilola and Omar, Michael and Hoang, Thi Minh Chau and Le, Hoang Son},
+  booktitle = {Proceedings of the International Conference on Autonomous Machine Intelligence (AMI 2027)},
+  year      = {2026},
+  address   = {Vinh Long, Vietnam},
+  note      = {April 22--24, 2027, in press}
+}
+```
+
 ## Repository layout
 
 ```text
@@ -176,7 +196,3 @@ is robust to gender. Zero-shot cross-lingual transfer (DAIC EN <-> Androids IT) 
 
 The exact command lines and hyper-parameters of each experiment are in `configs/experiments/*.yaml`; model checkpoints
 are not saved (only predictions and splits).
-
-## Citation
-
-If you use this code, please cite the accompanying paper (TTS26 / AMI): *TODO: add the reference.*
