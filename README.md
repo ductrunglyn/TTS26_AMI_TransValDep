@@ -28,7 +28,7 @@ If you use this code, please cite:
   booktitle = {Proceedings of the International Conference on Autonomous Machine Intelligence (AMI 2027)},
   year      = {2026},
   address   = {Vinh Long, Vietnam},
-  note      = {April 22--24, 2027, in press}
+  note      = {April 22-24, 2027, in press (SCOPUS Q4)}
 }
 ```
 
