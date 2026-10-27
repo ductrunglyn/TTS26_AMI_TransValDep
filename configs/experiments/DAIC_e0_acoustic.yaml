@@ -1,0 +1,7 @@
+# E0 — acoustic-only baseline (COVAREP), the "acoustic dominance" reference
+# everything must beat. Run with --modalities acoustic.
+model: {d: 64, dropout: 0.3, use_adv: true, use_group_dro: true, use_irm: false, use_visual: false, n_gender: 2}
+loss:  {alpha: 0.3, beta: 0.3, gamma: 0.1, pos_weight: 2.34}
+train: {epochs: 40, lr: 5.0e-4, batch_bags: 4, max_frames: 400, patience: 8, weight_decay: 1.0e-4}
+calib: {method: platt, threshold: fixed}
+cv:    {n_folds: 5, seeds: [0,1,2,3,4], mode: pooled, exp_name: daic_e0_acoustic}

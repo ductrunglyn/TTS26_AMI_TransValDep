@@ -1,0 +1,8 @@
+# DAIC full 4-modality with the STRONG text embedding (text_strong) + isotonic
+# calibration + Youden inner threshold. Run: --modalities audio,acoustic,text,visual
+#   --text_key text_strong
+model: {d: 64, dropout: 0.3, use_adv: true, use_group_dro: true, use_irm: false, use_visual: true, n_gender: 2}
+loss:  {alpha: 0.3, beta: 0.3, gamma: 0.1, pos_weight: 2.34}
+train: {epochs: 40, lr: 5.0e-4, batch_bags: 4, max_frames: 400, patience: 8, weight_decay: 1.0e-4}
+calib: {method: isotonic, threshold: youden_inner}
+cv:    {n_folds: 5, seeds: [0,1,2,3,4], mode: pooled, exp_name: daic_all_strong}

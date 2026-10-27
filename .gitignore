@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data, labels, features and results are hosted on Google Drive (see README.md)
+data/raw/
+data/interim/
+data/manifests/*
+!data/manifests/.gitkeep
+outputs/
+*.pt
+*.npy
+*.parquet
+*.zip
+*.aria2
